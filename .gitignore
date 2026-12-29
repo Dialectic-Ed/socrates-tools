@@ -1,0 +1,3 @@
+/socrates-tools
+*.env
+.DS_Store
